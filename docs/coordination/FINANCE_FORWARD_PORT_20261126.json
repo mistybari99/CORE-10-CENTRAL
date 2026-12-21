@@ -73,7 +73,7 @@
   ],
   "bridge_test": {
     "path": "tests/migrations/np06-sales-finance-bridge-e2e.sql",
-    "sha": "cf170e18bdc6772a2207a95b39717cb769cfb3b9"
+    "sha": "3597da7169a2382f3792982f133cea33a9545094"
   },
   "note": "0400/0401, canonical Sales 0300–0305 and Manufacturing 0500–0504 untouched; 0406/0407 need actual compatibility with canonical 0305; no hosted apply."
 }
